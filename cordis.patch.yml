@@ -1,0 +1,6 @@
+# dsh-release-age bundle patch: one host row over the desktop/web profile.
+# The row name resolves from the profile's node_modules, where
+# the bundle is installed ("Plugins" -> "Add plugin").
+- insert:
+    - id: release-age
+      name: dsh-release-age

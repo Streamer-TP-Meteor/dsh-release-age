@@ -1,0 +1,62 @@
+{
+  "name": "dsh-release-age",
+  "version": "0.2.0",
+  "private": true,
+  "description": "插件页显示每个版本的发布观察期（pnpm minimumReleaseAge）：标出现在真正装得上的最新版本，未满期的置灰并给倒计时。",
+  "license": "MIT",
+  "author": "Streamer-TP-Meteor",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Streamer-TP-Meteor/dsh-release-age.git"
+  },
+  "homepage": "https://github.com/Streamer-TP-Meteor/dsh-release-age#readme",
+  "bugs": {
+    "url": "https://github.com/Streamer-TP-Meteor/dsh-release-age/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1",
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dshCompat": {
+    "verifiedOn": "0.3.0-rc.2",
+    "note": "只声明下限；兼容性核对见 README 的「兼容性」一节。缺服务或官方结构变化时界面自动降级，不阻塞 DSH 加载。"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "files": [
+    "src/",
+    "lib/",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check src/index.js && node --check lib/client.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "minimumReleaseAge",
+    "supply-chain"
+  ]
+}
