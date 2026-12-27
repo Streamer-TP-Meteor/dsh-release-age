@@ -38,6 +38,7 @@ test('the bundle patch inserts the host row named like the package', () => {
 test('the licence file, README and changelog ship with the package metadata', () => {
   assert.match(read('LICENSE'), /^MIT License/)
   assert.ok(read('README.md').length > 500)
+  assert.match(read('CHANGELOG.md'), /## \[0\.3\.0\]/)
   assert.match(read('CHANGELOG.md'), /## \[0\.2\.0\]/)
   for (const file of ['README.md', 'CHANGELOG.md', 'SECURITY.md', 'LICENSE']) {
     assert.ok(pkg.files.includes(file), `${file} is in the published files list`)

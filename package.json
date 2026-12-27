@@ -1,6 +1,6 @@
 {
   "name": "dsh-release-age",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "插件页显示每个版本的发布观察期（pnpm minimumReleaseAge）：标出现在真正装得上的最新版本，未满期的置灰并给倒计时。",
   "license": "MIT",
@@ -26,8 +26,8 @@
     "node": "^22.19.0 || >=24.0.0"
   },
   "dshCompat": {
-    "verifiedOn": "0.3.0-rc.2",
-    "note": "只声明下限；兼容性核对见 README 的「兼容性」一节。缺服务或官方结构变化时界面自动降级，不阻塞 DSH 加载。"
+    "verifiedOn": "0.4.0-rc.1",
+    "note": "已按 0.4.0-rc.1 源码核对并适配新布局；只声明下限，兼容性核对见 README 的「兼容性」一节。缺服务或官方结构变化时界面自动降级，不阻塞 DSH 加载。"
   },
   "dsh": {
     "bundle": {
